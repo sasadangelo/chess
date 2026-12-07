@@ -1,7 +1,7 @@
 // Ripetizione spaziata (SM-2 semplificato), stato persistito in localStorage.
-// Usato sia dagli endgame che dai puzzle tattici, in due pool separati.
+// Usato da endgame, puzzle tattici e linee d'apertura, in pool separati.
 var SRS = (function() {
-    var POOLS = { ENDGAMES: 'srs_endgames', PUZZLES: 'srs_puzzles' };
+    var POOLS = { ENDGAMES: 'srs_endgames', PUZZLES: 'srs_puzzles', OPENINGS: 'srs_openings' };
     var SETTINGS_KEY = 'srs_settings';
     var DEFAULT_SETTINGS = { maxEndgamesPerDay: 5, maxPuzzlesPerDay: 10 };
 
@@ -61,9 +61,11 @@ var SRS = (function() {
         return due.slice(0, maxCount).map(function(entry) { return entry.id; });
     }
 
+    // Tutto in UTC, come todayStr(): con l'ora locale, a est di Greenwich (es. Italia)
+    // toISOString() riportava la data al giorno prima e ogni intervallo durava un giorno in meno.
     function addDays(dateStr, days) {
-        var d = new Date(dateStr + 'T00:00:00');
-        d.setDate(d.getDate() + days);
+        var d = new Date(dateStr + 'T00:00:00Z');
+        d.setUTCDate(d.getUTCDate() + days);
         return d.toISOString().slice(0, 10);
     }
 

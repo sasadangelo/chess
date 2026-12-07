@@ -66,6 +66,15 @@ Four Claude Code skills wrap this workflow end to end:
 * **chess-study-plan** — turns the weakness reports into a prioritized study plan in `docs/STUDY_PLAN.md`, linking each weakness to existing [studies](docs/study.md) and [exercises](docs/exercises.md) or flagging new ones to create.
 * **chess-coach** — picks a handful of the most instructive real positions from `chessgame/data/tactics_puzzles.csv` (via `select_coach_positions.py`) and explains each one in plain language for a 1100-1200 player (what was played vs the engine's move, why it's a mistake, what gap it reveals, what to do about it), plus a "path to 1200 → 1500" section, in `docs/COACH_NOTES.md`.
 
+## Opening Gym
+
+The **Opening Gym** (`chessgame/openings.html`) is a catalog of my repertoire lines, grouped by opening (Italian Game and London System so far) and taken from my Lichess studies. Each line has a color: I play only that side, and the gym plays the opponent's moves. There are two modes:
+
+* **Impara** highlights the expected move and shows the note explaining it.
+* **Allena** gives no hints (the right move is revealed only after 2 mistakes on the same move). The result schedules the line's next review with the same spaced-repetition engine as the Allenamento page (`js/srs.js`, pool `srs_openings`). **Ripasso di oggi** replays every line that is due.
+
+Lines live in `chessgame/data/openings.json`: one entry per opening (name, Lichess study link, description), each with its lines (`color`, `moves` in SAN from the start position, and `notes` keyed by the ply after which each note is shown). To add an opening or a line, edit that file. Progress is stored in the browser's `localStorage`, so it is per device.
+
 ## Tactics Gym
 
 The [Chess Gym](https://sasadangelo.github.io/chess/chessgame/index.html) also includes a **Tactics Gym** (`chessgame/tactics.html`): puzzles generated directly from my own games with Stockfish, not a generic puzzle set. It finds the moves where I lost the most material (mostly in lost games, where the [study plan](docs/STUDY_PLAN.md) shows blunders concentrate), tags each one with a difficulty (Facile/Media/Difficile, based on how large the mistake was) and a rough tactical category (Forchetta, Pezzo Appeso, Scoperta, Matto Mancato, or a generic fallback), and serves them one at a time in random order — the same puzzle never repeats twice in a row — so I can't just memorize a fixed sequence. Each puzzle links back to the original game for context.

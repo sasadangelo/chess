@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Opening Gym</title>
+        <link rel="stylesheet" href="css/chessboard-1.0.0.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="../assets/css/styles.css">
+        <style>
+            .intro { text-align: center; margin-bottom: 15px; }
+            #reviewBar { text-align: center; margin-bottom: 20px; }
+            .opening-card { border: 1px solid #ddd; border-radius: 6px; padding: 15px; margin-bottom: 20px; }
+            .opening-card h2 { margin-bottom: 4px; }
+            .opening-card .study-link { font-size: 0.9em; }
+            .opening-card .description { color: #555; margin: 8px 0 12px; }
+            .line-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 8px 0; border-top: 1px solid #eee; }
+            .line-name { flex: 1 1 240px; }
+            .line-color { font-size: 0.8em; padding: 2px 8px; border-radius: 10px; border: 1px solid #142e51; white-space: nowrap; }
+            .line-color.white { background: #fff; color: #142e51; }
+            .line-color.black { background: #142e51; color: #fff; }
+            .line-status { font-size: 0.85em; color: #666; min-width: 150px; }
+            .line-status.due { color: #c62828; font-weight: bold; }
+            .line-status.new { color: #1565c0; }
+            .line-row button { padding: 6px 12px; margin-top: 0; }
+            #trainer { display: none; }
+            #trainerHeader { text-align: center; }
+            #trainerHeader h2 { margin: 10px 0 2px; }
+            #trainerMode { color: #666; }
+            #moveProgress { text-align: center; font-weight: bold; }
+            #feedback { text-align: center; min-height: 1.5em; margin-top: 8px; }
+            #feedback.correct { color: #2e7d32; }
+            #feedback.wrong { color: #c62828; }
+            #notePanel { display: none; }
+            #notePanel .note-move { font-weight: bold; margin-right: 6px; }
+            #endActions { display: none; text-align: center; }
+            .square-55d63.opening-hint { box-shadow: inset 0 0 0 4px rgba(46, 125, 50, 0.85); }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+              <div id="logo">
+                <img src="../assets/img/chess-gym-logo.png" alt="Logo" width="120" height="120">
+              </div>
+              <nav id="social-nav">
+                <a href="#" target="_blank"><img src="../assets/img/facebook.png" alt="Facebook"></a>
+                <a href="#" target="_blank"><img src="../assets/img/twitter.png" alt="Twitter"></a>
+                <a href="#" target="_blank"><img src="../assets/img/instagram.png" alt="Instagram"></a>
+              </nav>
+            </div>
+        </header>
+        <div class="container main">
+            <aside id="sidebar">
+                <ul>
+                    <li><a href="../index.html">Overview</a></li>
+                    <li><a href="../chessgame/openings.html">Opening Gym</a></li>
+                    <li><a href="../chessgame/index.html">End Game Gym</a></li>
+                    <li><a href="../chessgame/tactics.html">Tactics Gym</a></li>
+                    <li><a href="../chessgame/training.html">Allenamento</a></li>
+                </ul>
+            </aside>
+            <main id="content">
+                <h1>Opening Gym</h1>
+
+                <div id="catalog">
+                    <p class="intro">Le linee del tuo repertorio, prese dai tuoi studi Lichess. <b>Impara</b> ti mostra la mossa giusta e il perché. <b>Allena</b> non ti dà aiuti, e il risultato decide quando la linea torna da ripassare.</p>
+                    <div id="reviewBar">
+                        <button id="reviewDueBtn">Ripasso di oggi</button>
+                    </div>
+                    <div id="openingList"></div>
+                </div>
+
+                <div id="trainer">
+                    <button id="backBtn">&larr; Catalogo</button>
+                    <div id="trainerHeader">
+                        <h2 id="lineTitle"></h2>
+                        <div id="trainerMode"></div>
+                    </div>
+
+                    <div id="board"></div>
+
+                    <div id="moveProgress"></div>
+                    <div id="feedback"></div>
+                    <div id="notePanel"><span class="note-move" id="noteMove"></span><span id="noteText"></span></div>
+                    <div id="endActions">
+                        <button id="nextLineBtn">Prossima linea</button>
+                        <button id="retryBtn">Ripeti</button>
+                        <button id="drillBtn">Allena questa linea</button>
+                    </div>
+                </div>
+
+                <script src="js/jquery-3.6.0.min.js"></script>
+                <script src="js/chessboard-1.0.0.min.js"></script>
+                <script src="js/chess.min.js"></script>
+                <script src="js/srs.js"></script>
+                <script src="js/click-to-move.js"></script>
+                <script src="js/openings.js"></script>
+            </main>
+        </div>
+        <footer>
+            <div class="container">
+              <p>&copy; 2024 Salvatore D'Angelo Chess Gym. All rights reserved.</p>
+            </div>
+          </footer>
+      </body>
+</html>

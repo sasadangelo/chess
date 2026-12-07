@@ -5,7 +5,7 @@ class ChessPlatform:
         raise NotImplementedError("Subclasses must implement download method")
 
 CHESSCOM_HEADERS = { \
-    'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36' \
+    'user-agent': 'chess-gamegrab/1.0' \
 }
 
 class ChessComPlatform(ChessPlatform):

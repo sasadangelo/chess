@@ -1,12 +1,12 @@
-# Weakness Report for sasadangelo (standard, 160 games)
+# Weakness Report for sasadangelo (standard, 200 games)
 
 ## Sintesi
 
-Total games: 160
-- Win games: 72 (45.00 %)
-- Lost games: 64 (40.00 %)
-- Draw games: 24 (15.00 %)
-- Rating trend: 1209 (2023-03-04) -> 1164 (2026-06-29) (-45)
+Total games: 200
+- Win games: 89 (44.50 %)
+- Lost games: 86 (43.00 %)
+- Draw games: 25 (12.50 %)
+- Rating trend: 1163 (2023-04-08) -> 1137 (2026-11-23) (-26)
 
 ## Punti di forza (aperture migliori)
 
@@ -15,19 +15,20 @@ Total games: 160
 | Apertura | Partite | Vittorie | Sconfitte | Patte | Win rate |
 |----------|---------|----------|-----------|-------|----------|
 | Caro-Kann Defense | 7 | 4 | 3 | 0 | 57.1% |
-| Italian Game | 37 | 17 | 16 | 4 | 45.9% |
-| Sicilian Defense | 5 | 2 | 2 | 1 | 40.0% |
-| Philidor Defense | 5 | 2 | 1 | 2 | 40.0% |
+| Italian Game | 42 | 19 | 19 | 4 | 45.2% |
+| Petrov's Defense | 7 | 3 | 2 | 2 | 42.9% |
+| King's Pawn Opening | 5 | 2 | 2 | 1 | 40.0% |
+| Sicilian Defense | 6 | 2 | 3 | 1 | 33.3% |
 
 ### Come Nero
 
 | Apertura | Partite | Vittorie | Sconfitte | Patte | Win rate |
 |----------|---------|----------|-----------|-------|----------|
-| Ponziani | 5 | 4 | 1 | 0 | 80.0% |
-| Center Game | 6 | 4 | 2 | 0 | 66.7% |
-| Italian Game | 18 | 8 | 8 | 2 | 44.4% |
-| Queen's Pawn Opening | 6 | 2 | 2 | 2 | 33.3% |
-| Scotch Game | 10 | 3 | 4 | 3 | 30.0% |
+| London System | 5 | 4 | 1 | 0 | 80.0% |
+| Ponziani | 5 | 3 | 2 | 0 | 60.0% |
+| Queen's Pawn Opening | 10 | 5 | 3 | 2 | 50.0% |
+| Center Game | 8 | 4 | 4 | 0 | 50.0% |
+| Italian Game | 19 | 9 | 8 | 2 | 47.4% |
 
 ## Punti deboli (aperture peggiori)
 
@@ -35,20 +36,21 @@ Total games: 160
 
 | Apertura | Partite | Vittorie | Sconfitte | Patte | Win rate |
 |----------|---------|----------|-----------|-------|----------|
-| Sicilian Defense | 5 | 2 | 2 | 1 | 40.0% |
-| Philidor Defense | 5 | 2 | 1 | 2 | 40.0% |
-| Italian Game | 37 | 17 | 16 | 4 | 45.9% |
-| Caro-Kann Defense | 7 | 4 | 3 | 0 | 57.1% |
+| Sicilian Defense | 6 | 2 | 3 | 1 | 33.3% |
+| Philidor Defense | 6 | 2 | 2 | 2 | 33.3% |
+| King's Pawn Opening | 5 | 2 | 2 | 1 | 40.0% |
+| Petrov's Defense | 7 | 3 | 2 | 2 | 42.9% |
+| Italian Game | 42 | 19 | 19 | 4 | 45.2% |
 
 ### Come Nero
 
 | Apertura | Partite | Vittorie | Sconfitte | Patte | Win rate |
 |----------|---------|----------|-----------|-------|----------|
-| Queen's Gambit | 6 | 1 | 4 | 1 | 16.7% |
+| Four Knights Game | 5 | 1 | 4 | 0 | 20.0% |
 | Spanish Game | 8 | 2 | 5 | 1 | 25.0% |
-| Scotch Game | 10 | 3 | 4 | 3 | 30.0% |
-| Queen's Pawn Opening | 6 | 2 | 2 | 2 | 33.3% |
-| Italian Game | 18 | 8 | 8 | 2 | 44.4% |
+| Scotch Game | 11 | 4 | 4 | 3 | 36.4% |
+| Italian Game | 19 | 9 | 8 | 2 | 47.4% |
+| Queen's Pawn Opening | 10 | 5 | 3 | 2 | 50.0% |
 
 ## Perché perdi
 
@@ -56,16 +58,16 @@ Total games: 160
 
 | Causa | Partite | % |
 |-------|---------|---|
-| Resa | 56 | 87.5% |
-| Scacco matto | 8 | 12.5% |
+| Resa | 75 | 87.2% |
+| Scacco matto | 11 | 12.8% |
 
 ### Cause delle vittorie (confronto)
 
 | Causa | Partite | % |
 |-------|---------|---|
-| Resa | 42 | 58.3% |
-| Tempo scaduto | 18 | 25.0% |
-| Scacco matto | 12 | 16.7% |
+| Resa | 47 | 52.8% |
+| Tempo scaduto | 25 | 28.1% |
+| Scacco matto | 17 | 19.1% |
 
 ## Partite perse in meno di 15 mosse
 
