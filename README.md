@@ -68,7 +68,7 @@ Four Claude Code skills wrap this workflow end to end:
 
 ## Opening Gym
 
-The **Opening Gym** (`chessgame/openings.html`) is a catalog of my repertoire lines, grouped by opening (Italian Game and London System so far) and taken from my Lichess studies. Each line has a color: I play only that side, and the gym plays the opponent's moves. There are two modes:
+The **Opening Gym** (`chessgame/openings.html`) is a catalog of my repertoire lines, grouped by opening (Italian Game, Alapin Sicilian and London System so far) and taken from my Lichess studies. Each line has a color: I play only that side, and the gym plays the opponent's moves. There are two modes:
 
 * **Impara** highlights the expected move and shows the note explaining it.
 * **Allena** gives no hints (the right move is revealed only after 2 mistakes on the same move). The result schedules the line's next review with the same spaced-repetition engine as the Allenamento page (`js/srs.js`, pool `srs_openings`). **Ripasso di oggi** replays every line that is due.

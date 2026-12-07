@@ -4,80 +4,72 @@
       "id": "italian",
       "name": "Partita Italiana",
       "study": "https://lichess.org/study/tVbAc09e",
-      "description": "La tua apertura col Bianco: 1.e4 e5 2.Nf3 Nc6 3.Bc4, l'alfiere punta subito su f7. Ci sono anche due linee col Nero, per quando la giocano contro di te.",
+      "description": "La tua apertura col Bianco: 1.e4 e5 2.Nf3 Nc6 3.Bc4, l'alfiere punta subito su f7. Ci sono anche tre linee col Nero, per quando la giocano contro di te (tu rispondi 3...Bc5).",
       "lines": [
         {
-          "id": "italian-piano-central",
-          "name": "Giuoco Piano: attacco centrale (7...Bxd2+)",
+          "id": "italian-piano-d3",
+          "name": "Giuoco Piano: 4.c3 Nf6 5.d3",
           "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Bxd2+", "Nbxd2"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d3", "d6", "O-O", "O-O", "Re1", "a6", "Bb3", "Ba7", "Nbd2"],
           "notes": {
             "5": "L'alfiere in c4 punta su f7, il punto più debole del Nero: è difeso solo dal re.",
-            "7": "c3 prepara d4: vuoi due pedoni al centro.",
-            "9": "Attacco centrale: d4 colpisce e5.",
-            "12": "Scacco di alfiere: è la mossa migliore del Nero.",
-            "13": "Bd2 para lo scacco e offre il cambio degli alfieri.",
-            "15": "Riprendi col cavallo: hai il centro pieno (e4 + d4) e una posizione equilibrata."
+            "7": "c3 toglie al Nero la casa d4 e prepara d4 per più avanti.",
+            "9": "d3: difendi e4 con calma. È la tua mossa abituale (17 partite su 17): si gioca lento e si manovra.",
+            "13": "Re1 rinforza e4. Ora d4 diventa una minaccia.",
+            "14": "a6 fa due cose: libera la casa a7 per l'alfiere nero e prepara ...b5, che caccerebbe il tuo alfiere da c4 guadagnando tempo.",
+            "15": "Bb3: ritiri l'alfiere lungo la stessa diagonale prima che ...b5 o ...d5 lo caccino. In b3 è al sicuro, difeso dal pedone a2, e punta ancora su f7. Se il Nero gioca ...Na5, rispondi Bc2 per non cambiarlo.",
+            "16": "Ba7: anche il Nero ritira l'alfiere lungo la sua diagonale, lontano dai tuoi d4 e b4. Da a7 continua a puntare su f2.",
+            "17": "Manovra tipica: il cavallo va in f1 e poi in g3. Più avanti gioca h3, contro ...Bg4 e ...Ng4, e spingi d4 quando sei pronto."
           }
         },
         {
-          "id": "italian-piano-central-nxe4",
-          "name": "Giuoco Piano: attacco centrale (7...Nxe4)",
+          "id": "italian-two-knights-d3",
+          "name": "Due Cavalli: 4.d3 Bc5",
           "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Nxe4", "Bxb4", "Nxb4", "Bxf7+", "Kxf7", "Qb3+"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d3", "Bc5", "c3", "O-O", "O-O", "d6", "Re1"],
           "notes": {
-            "14": "Il Nero prende il pedone in e4 invece di cambiare: è la risposta più forte.",
-            "15": "Cambia gli alfieri.",
-            "17": "Bxf7+ è rischiosa: sacrifichi l'alfiere, ma il re nero perde l'arrocco.",
-            "19": "Scacco e attacco al cavallo in b4: riprendi il materiale."
+            "6": "Nf6 attacca e4.",
+            "7": "d3: difendi e4 senza rischi. È la tua mossa abituale (29 partite su 31).",
+            "9": "c3, come nel Giuoco Piano.",
+            "13": "Sei nella stessa posizione della linea \"Giuoco Piano: 4.c3 Nf6 5.d3\": stessi piani (a6/Bb3, poi Nbd2-f1-g3, h3 e d4)."
           }
         },
         {
-          "id": "italian-pianissimo",
-          "name": "Giuoco Pianissimo (Nepomniachtchi–Carlsen 2021)",
+          "id": "italian-two-knights-d3-d5",
+          "name": "Due Cavalli: 4.d3 d5",
           "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d3", "Bc5", "c3", "d6", "O-O", "a5", "Re1", "Ba7", "Na3", "h6", "Nc2", "O-O"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d3", "d5", "exd5", "Nxd5", "O-O", "Be7", "Re1"],
           "notes": {
-            "7": "Pianissimo: d3 difende e4 con calma, senza aprire subito il gioco.",
-            "9": "c3 prepara d4 per più avanti e toglie la casa b4 ai pezzi neri.",
-            "13": "Re1 rinforza e4 prima di espandersi.",
-            "15": "Manovra tipica: il cavallo va in e3 passando per c2.",
-            "17": "Dal c2 il cavallo arriverà in e3, da dove controlla d5 e f5."
+            "8": "d5 libera il gioco nero e attacca e4.",
+            "9": "Prendi in d5.",
+            "10": "Il cavallo in d5 è centrale, ma ora il pedone e5 è difeso solo dal cavallo c6.",
+            "11": "Arrocca prima di tutto.",
+            "13": "Re1: la torre e il cavallo f3 fanno pressione su e5. Poi Nbd2-e4 oppure c3 e d4."
           }
         },
         {
-          "id": "italian-evans",
-          "name": "Gambetto Evans",
+          "id": "italian-two-knights-d3-h6",
+          "name": "Due Cavalli: 4.d3 h6",
           "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5", "d4"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d3", "h6", "c3", "d6", "O-O", "Be7", "Re1", "O-O", "Bb3"],
           "notes": {
-            "7": "Gambetto Evans: dai un pedone in cambio di sviluppo veloce e del centro.",
-            "9": "c3 attacca l'alfiere: guadagni un tempo e prepari d4.",
-            "11": "Il centro è tuo: sviluppa i pezzi e arrocca in fretta."
+            "8": "h6 impedisce Ng5 e Bg5. Non minaccia niente: continua col tuo piano.",
+            "9": "c3, come sempre.",
+            "13": "Re1 rinforza e4.",
+            "15": "Bb3 mette l'alfiere al sicuro da ...Na5 e ...d5. Poi Nbd2-f1-g3 e d4."
           }
         },
         {
-          "id": "italian-fried-liver",
-          "name": "Due Cavalli: attacco Fegato Fritto",
+          "id": "italian-h6-d4",
+          "name": "3...h6: apri il centro con 4.d4",
           "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+", "Ke6", "Nc3"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "h6", "d4", "exd4", "Nxd4", "Nxd4", "Qxd4"],
           "notes": {
-            "7": "Ng5: cavallo e alfiere attaccano insieme f7.",
-            "8": "d5 è la difesa corretta: chiude la diagonale dell'alfiere.",
-            "10": "Nxd5? è un errore: ora puoi sacrificare il cavallo.",
-            "11": "Fegato Fritto: dai il cavallo per tirare fuori il re dall'arrocco.",
-            "13": "Scacco: il cavallo in d5 è inchiodato sul re.",
-            "15": "Un terzo pezzo attacca d5. Il re nero è in mezzo alla scacchiera e in grave pericolo."
-          }
-        },
-        {
-          "id": "italian-two-knights-d6",
-          "name": "Due Cavalli: punire 4...d6",
-          "color": "white",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d6", "Nxf7"],
-          "notes": {
-            "8": "d6? non difende f7: era necessario d5.",
-            "9": "Forchetta: il cavallo attacca donna e torre insieme."
+            "6": "h6 non sviluppa nessun pezzo: a questo livello lo vedi spesso (27 partite).",
+            "7": "d4: apri il centro mentre il Nero è in ritardo di sviluppo. È la tua mossa abituale.",
+            "9": "Riprendi col cavallo, che ora è al centro.",
+            "10": "Il Nero cambia i cavalli.",
+            "11": "La donna in d4 domina il centro. Ora sviluppa: Nc3, Be3 o Bf4, e arrocca. Se invece il Nero gioca 5...Ne5, ritira l'alfiere in b3."
           }
         },
         {
@@ -103,33 +95,46 @@
           }
         },
         {
-          "id": "italian-black-ng5-na5",
-          "name": "Col Nero: contro 4.Ng5 gioca 5...Na5",
+          "id": "italian-black-ng5-nxf7",
+          "name": "Col Nero: 4.d3 Nf6 5.Ng5 O-O, se prende in f7",
           "color": "black",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5", "Bb5+", "c6", "dxc6", "bxc6", "Be2", "h6", "Nf3", "e4", "Ne5", "Bd6"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "d3", "Nf6", "Ng5", "O-O", "Nxf7", "Rxf7", "Bxf7+", "Kxf7"],
           "notes": {
-            "7": "Il Bianco attacca f7 con cavallo e alfiere. Rispondi d5: chiudi la diagonale dell'alfiere.",
-            "9": "Qui NON giocare Nxd5? (il Bianco risponde Nxf7, Fegato Fritto). In blitz hai perso così due partite. La mossa giusta è Na5.",
-            "10": "Na5 attacca l'alfiere in c4: lo togli dalla diagonale di f7.",
-            "11": "Scacco: interponi c6.",
-            "12": "c6: sacrifichi un pedone in cambio di sviluppo veloce.",
-            "16": "h6 caccia il cavallo dalla casa g5.",
-            "18": "e4 guadagna spazio e un altro tempo sul cavallo.",
-            "20": "Hai un pedone in meno ma più spazio e pezzi attivi: è la linea principale, ed è buona per il Nero."
+            "6": "Bc5: è la tua risposta abituale all'Italiana (43 partite su 44).",
+            "8": "Nf6 sviluppa e attacca e4, che è difeso da d3.",
+            "9": "Ng5 attacca f7 con cavallo e alfiere. Te lo giocano spesso (7 partite).",
+            "10": "Arrocca! La torre in f8 difende f7. Non serve d5 né h6.",
+            "11": "Il Bianco prende in f7.",
+            "12": "Riprendi con la torre.",
+            "14": "Hai due pezzi, cavallo e alfiere, contro torre e pedone: in mediogioco valgono di più. Riporta il re in g8 e sviluppa con ...d6 e ...Bg4."
           }
         },
         {
-          "id": "italian-black-piano",
-          "name": "Col Nero: Giuoco Piano, colpisci con ...d5",
+          "id": "italian-black-ng5-o-o",
+          "name": "Col Nero: 4.d3 Nf6 5.Ng5 O-O 6.O-O",
           "color": "black",
-          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Bxd2+", "Nbxd2", "d5", "exd5", "Nxd5", "Qb3", "Nce7", "O-O", "O-O"],
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "d3", "Nf6", "Ng5", "O-O", "O-O", "h6", "Nf3", "d6"],
           "notes": {
-            "10": "Prendi in d4: non lasciare al Bianco due pedoni centrali indisturbati.",
-            "12": "Scacco di alfiere: è la risposta migliore.",
-            "16": "d5! Colpisci subito il centro: è la mossa chiave di questa linea.",
-            "19": "La donna attacca d5 e b7.",
-            "20": "Nce7 difende il cavallo in d5.",
-            "22": "Arrocca: la posizione è equilibrata e il pedone d4 del Bianco è isolato."
+            "10": "Arrocca: f7 è difeso dalla torre.",
+            "11": "Il Bianco arrocca invece di prendere.",
+            "12": "h6 manda indietro il cavallo. Se il Bianco prende in f7, Rxf7 Bxf7+ Kxf7 e hai due pezzi per la torre.",
+            "13": "Il cavallo torna in f3: ha perso due tempi per niente.",
+            "14": "d6 apre l'alfiere c8. Il piano è ...Be6 per cambiare l'alfiere che punta su f7, ...a6 e ...Ba7."
+          }
+        },
+        {
+          "id": "italian-black-nc3",
+          "name": "Col Nero: 4.d3 Nf6 5.Nc3 (o 4.Nc3, 4.O-O)",
+          "color": "black",
+          "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "d3", "Nf6", "Nc3", "d6", "Bg5", "h6", "Bxf6", "Qxf6", "Nd5", "Qd8"],
+          "notes": {
+            "9": "Nc3: posizione tranquilla e simmetrica. Ci arrivi anche dopo 4.Nc3 o 4.O-O seguiti da d3.",
+            "10": "d6: rinforza e5 e apre l'alfiere c8.",
+            "11": "Bg5 inchioda il cavallo f6 sulla donna.",
+            "12": "h6: chiedi all'alfiere di decidere.",
+            "14": "Riprendi con la donna: hai la coppia degli alfieri.",
+            "15": "Nd5 attacca la donna e minaccia Nxc7.",
+            "16": "Qd8 difende c7. Poi ...Ne7 per cambiare il cavallo in d5, ...O-O e ...c6."
           }
         }
       ]
