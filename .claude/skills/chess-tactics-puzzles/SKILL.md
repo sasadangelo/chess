@@ -29,3 +29,4 @@ Genera puzzle "trova la mossa" a partire dagli errori reali dell'utente, per all
 - Categoria e difficoltà sono euristiche pragmatiche (vedi commenti in [src/model/puzzle_extraction.py](../../src/model/puzzle_extraction.py)), non un rating di puzzle calibrato: bastano per allenamento randomizzato, non per un confronto scientifico tra puzzle.
 - `--include-wins` estende l'analisi anche a partite vinte/patte (occasioni tattiche mancate anche quando si vince) — non usato di default per contenere i tempi.
 - Rilanciare periodicamente (dopo aver aggiornato le partite con `chess-fetch`) per tenere il pool di puzzle fresco: il file viene sovrascritto a ogni run.
+- Il CSV include anche `PlayerMove` (la mossa realmente giocata, non solo `Solution`), `MoveNumber` e `CpLoss`: sono i campi che la skill `chess-coach` usa per spiegare "hai giocato X invece di Y, ed ecco perché è un errore" invece di mostrare solo la mossa corretta.

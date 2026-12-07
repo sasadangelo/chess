@@ -15,9 +15,11 @@ PIECE_VALUES = {
 
 
 class PuzzleCandidate:
-    def __init__(self, fen, solution_uci, cp_loss, category, difficulty, game):
+    def __init__(self, fen, solution_uci, player_move_uci, move_number, cp_loss, category, difficulty, game):
         self.fen = fen
         self.solution_uci = solution_uci
+        self.player_move_uci = player_move_uci
+        self.move_number = move_number
         self.cp_loss = cp_loss
         self.category = category
         self.difficulty = difficulty
@@ -104,6 +106,7 @@ def find_puzzles(game_collection, username, engine, depth=14, min_cp_loss=200, i
                 continue
 
             fen_before = board.fen()
+            move_number = board.fullmove_number
             info_before = engine.analyse(board, chess.engine.Limit(depth=depth))
             score_before = info_before["score"].pov(mover_color)
             best_move = info_before["pv"][0] if info_before.get("pv") else move
@@ -120,6 +123,8 @@ def find_puzzles(game_collection, username, engine, depth=14, min_cp_loss=200, i
                 board_before_move = chess.Board(fen_before)
                 category = _classify_category(board_before_move, best_move, mover_color, mate_missed)
                 difficulty = _difficulty_from_cp_loss(cp_loss)
-                puzzles.append(PuzzleCandidate(fen_before, best_move.uci(), cp_loss, category, difficulty, game))
+                puzzles.append(PuzzleCandidate(
+                    fen_before, best_move.uci(), move.uci(), move_number, cp_loss, category, difficulty, game
+                ))
 
     return puzzles

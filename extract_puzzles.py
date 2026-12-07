@@ -38,10 +38,11 @@ if __name__ == "__main__":
             engine.quit()
 
         with open(args.output, "w") as f:
-            f.write("ID, Category, Difficulty, FEN, Solution, GameLink, Date, Opening\n")
+            f.write("ID, Category, Difficulty, FEN, Solution, PlayerMove, MoveNumber, CpLoss, GameLink, Date, Opening\n")
             for i, puzzle in enumerate(puzzles):
                 f.write(
                     f"{i + 1}, {puzzle.category}, {puzzle.difficulty}, {puzzle.fen}, {puzzle.solution_uci}, "
+                    f"{puzzle.player_move_uci}, {puzzle.move_number}, {puzzle.cp_loss}, "
                     f"{puzzle.game_link}, {puzzle.date.strftime('%Y-%m-%d')}, {puzzle.opening_name}\n"
                 )
 

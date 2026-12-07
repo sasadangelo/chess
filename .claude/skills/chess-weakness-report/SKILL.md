@@ -30,4 +30,4 @@ Analisi leggera (nessun motore scacchistico) delle debolezze del giocatore, basa
 ## Note
 
 - I report sono file markdown in `docs/`, coerenti con lo stile dei `REPORT_*.md` già esistenti (generati da `report.py`).
-- Questa analisi è "no engine": non individua blunder specifici mossa per mossa né temi tattici precisi. Per quello serve una futura skill basata su Stockfish (roadmap, non ancora implementata).
+- Questa analisi è "no engine": non individua blunder specifici mossa per mossa né temi tattici precisi. Per quello usa la skill `chess-tactics-puzzles` (Stockfish) e, per la spiegazione delle posizioni critiche in linguaggio semplice, `chess-coach`.

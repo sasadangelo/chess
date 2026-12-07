@@ -60,10 +60,11 @@ python3 weakness_report.py --user sasadangelo --num-games 200 --time-control rap
 
 (`--time-control` accepts `rapid`, `blitz`, `bullet`, `standard` for daily games.)
 
-Three Claude Code skills wrap this workflow end to end:
+Four Claude Code skills wrap this workflow end to end:
 * **chess-fetch** — refreshes `sasadangelo.pgn` with the latest rapid/blitz/daily games from chess.com.
 * **chess-weakness-report** — regenerates the weakness reports for each time control and summarizes the key findings.
 * **chess-study-plan** — turns the weakness reports into a prioritized study plan in `docs/STUDY_PLAN.md`, linking each weakness to existing [studies](docs/study.md) and [exercises](docs/exercises.md) or flagging new ones to create.
+* **chess-coach** — picks a handful of the most instructive real positions from `chessgame/data/tactics_puzzles.csv` (via `select_coach_positions.py`) and explains each one in plain language for a 1100-1200 player (what was played vs the engine's move, why it's a mistake, what gap it reveals, what to do about it), plus a "path to 1200 → 1500" section, in `docs/COACH_NOTES.md`.
 
 ## Tactics Gym
 
