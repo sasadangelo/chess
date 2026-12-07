@@ -1,27 +1,83 @@
 # My Study Plan
 
-Piano di studio basato sui [Weakness Report](WEAKNESS_REPORT_Rapid.md) ([Rapid](WEAKNESS_REPORT_Rapid.md), [Blitz](WEAKNESS_REPORT_Blitz.md), [Daily](WEAKNESS_REPORT_Daily.md)) generati il 2026-09-15 su 200/200/200 partite. Aggiornato dalla skill `chess-study-plan`.
+Piano di studio basato sui Weakness Report ([Rapid](WEAKNESS_REPORT_Rapid.md), [Blitz](WEAKNESS_REPORT_Blitz.md), [Daily](WEAKNESS_REPORT_Daily.md)) del 2026-12-07, ciascuno sulle ultime 200 partite, e su analisi aggiuntive delle partite in [sasadangelo.pgn](../sasadangelo.pgn). Il time control principale è il **rapid 10 minuti senza incremento** (rating 1042 → 1104 dal 31/10 al 07/12). Aggiornato dalla skill `chess-study-plan`.
 
 ## Priorità immediate
 
-1. **Tattica di base, non nuove aperture — priorità confermata.** Nel 69.4% (rapid) e 85.7% (daily) dei casi perdi per resa, quasi sempre dopo aver perso materiale a metà partita. In [study.md](study.md) esiste ancora un solo studio tattico (Fork): manca copertura di Pin, Skewer, Discovered Attack, Deflection/Removing the Defender. **Azione**: creare questi 4 studi Lichess (stesso formato di [chess-tactics-fork](https://lichess.org/study/Qqx06eH1)). Da questa revisione c'è anche un secondo strumento complementare: la skill `chess-tactics-puzzles` genera puzzle dalle tue stesse partite perse (Tactics Gym, `chessgame/tactics.html`), e la nuova skill `chess-coach` spiega in linguaggio semplice alcune di queste posizioni reali (cosa hai giocato, perché è un errore, cosa studiare) — usale insieme agli studi teorici, non al posto loro: gli studi insegnano il pattern, il coach mostra dove ti manca nelle tue partite vere.
-2. **Rating rapid in calo, non solo stagnante.** Sceso da 1124 (28/06) a 1081 (13/09), -43 in ~2.5 mesi — la revisione precedente segnalava un "leggero calo da ricontrollare": ora è confermato su una finestra più lunga, non rumore statistico. Combinato col punto 1 (69.4% resa), il calo è coerente con blunder di mediogioco non ancora corretti, non con un problema di repertorio.
-3. **Gestione del tempo in blitz — ancora la causa #1, ma il rating adesso scende.** Il tempo scaduto resta la causa singola più frequente (42.4% delle sconfitte, sopra la resa al 37.4%) e pesa il 24% anche tra le vittorie. Novità rispetto alla revisione precedente: allora il rating blitz saliva nonostante il problema (549→721); ora è in calo (712→686, -26 nelle ultime 3 settimane). **Azione invariata**: non è teoria, è allenamento a giocare più veloce nelle prime 10-15 mosse note ed evitare di pensare a lungo su posizioni semplici — ma il calo di rating toglie l'attenuante "sto solo giocando più lento di quanto valga".
-4. **Repertorio col Nero contro l'Italian Game — persistente, non ancora affrontato.** 29.4% win rate su 17 partite in rapid (contro 62.5% quando la giochi tu da Bianco su 32 partite) — stesso divario segnalato nella revisione precedente (era 31.2%/16, praticamente invariato: nessun intervento nel frattempo). In [study.md](study.md) non c'è ancora uno studio dedicato. **Azione**: creare uno studio "Italian Game — difesa col Nero" (es. Two Knights Defense o Hungarian Defense) prima di continuare a giocarla a memoria.
+1. **Perdi pezzi nel mediogioco e non vedi le minacce al re.** In rapid il 69,2% delle sconfitte è per abbandono, quasi sempre dopo aver perso materiale, e il 27,5% è per scacco matto (era il 24,5% a settembre). Il problema non è l'apertura: con l'Italiana solo 7 sconfitte su 45 arrivano entro la 20ª mossa. **Azione**: la [lista di controllo](#lista-di-controllo-a-ogni-mossa) a ogni mossa, più la tattica quotidiana (vedi [Routine](#routine-quotidiana)).
+2. **Abbandoni troppo presto.** Su 64 partite rapid abbandonate, in 27 (42%) avevi al massimo un pezzo in meno, e in 7 il materiale era pari o a tuo favore. **Azione**: la [regola sull'abbandono](#regola-sullabbandono).
+3. **La Siciliana col Bianco.** È l'apertura in cui fai più fatica col Bianco: 3 vinte, 9 perse e 2 patte su 14 partite (in rapid 1-6-1). Le sconfitte arrivano presto (in media alla 25ª mossa), quindi qui il problema è davvero l'apertura. **Azione**: le 4 linee dell'**Alapin (2.c3)** nell'[Opening Gym](../chessgame/openings.html). Il piano è lo stesso dell'Italiana: c3 e poi d4.
+4. **Secondaria: col Nero dopo 1.e4 e5 2.Nf3 Nc6, quando il Bianco gioca 3.Bb5, 3.Nc3 o 3.c3** (Spagnola, Quattro Cavalli, Ponziani). In 40 partite hai 12 vinte, 27 perse e 1 patta (31%), e in rapid 1 vinta su 11. Le sconfitte però arrivano tardi (in media alla 44ª mossa): esci dall'apertura in una posizione giocabile e poi ti manca il piano. **Azione**: dopo i punti 1-3, ripassa lo [studio sulla Spagnola](https://lichess.org/study/Lml6kbni) e poi aggiungi all'Opening Gym 2-3 idee per ciascuna delle tre aperture.
+
+## Lista di controllo a ogni mossa
+
+**Dopo la mossa dell'avversario:**
+1. Mi dà scacco? Prende qualcosa? Cosa attacca adesso, **compreso il mio re**?
+2. Cosa vuole fare alla prossima mossa? È la **profilassi** (esempio tipico: Bb3 nell'Italiana, prima che arrivino ...Na5, ...d5, ...b5 o ...Be6).
+
+**Prima della tua mossa:**
+3. Dopo la mia mossa, quali scacchi e quali catture ha lui?
+4. Il pezzo che muovo, o quello che lascio scoperto, resta difeso?
+
+In 10 minuti senza incremento hai circa 15 secondi a mossa: il controllo deve durare 3-5 secondi, ma va fatto **a ogni mossa**, anche quando la mossa sembra ovvia.
+
+### Quando lasciare un pezzo indifeso
+
+- **Indifeso non vuol dire attaccato.** Un pezzo indifeso ma non attaccato è normale. Diventa un problema quando l'avversario può attaccarlo insieme a un'altra cosa (forchetta, attacco doppio). I GM dicono "i pezzi sciolti cadono" (*Loose Pieces Drop Off*, John Nunn).
+- Lasciare un pezzo **in presa** ha senso solo in tre casi:
+  1. **Sacrificio calcolato**: vedi una serie di scacchi e catture che porta al matto o a recuperare più materiale.
+  2. **Pezzo avvelenato**: se lo prende, hai già pronta una tattica concreta.
+  3. **Hai una minaccia più grande**: ignori la sua minaccia perché la tua è più forte (un matto, un attacco alla donna).
+- **La regola**: se non sai dire in una frase cosa ottieni in cambio, non è un sacrificio, è un pezzo regalato.
+
+## Regola sull'abbandono
+
+- **Abbandona solo** se hai la donna o una torre in meno senza nessun gioco in cambio, oppure se il matto è inevitabile.
+- **Con un pezzo in meno, continua a giocare.** A 1100 anche l'avversario sbaglia spesso e restituisce il materiale. In più, a 10 minuti senza incremento, un avversario a corto di tempo può perdere per il tempo.
+- Quando sei sotto di materiale, cerca complicazioni (attacchi al re, pedoni passati) e prova a mettere l'avversario sotto pressione col tempo.
+
+## Routine quotidiana
+
+| Cosa | Tempo |
+|---|---|
+| 10 esercizi da *1001 Chess Exercises for Beginners* (Masetti, Messa), risolti dal libro senza muovere i pezzi, oppure i temi facili dei puzzle Lichess (Pezzo in presa, Forchetta, Inchiodatura, Matto in 1/2) | 10-15 min |
+| [Allenamento di oggi](../chessgame/training.html) (i tuoi puzzle e i finali, con la ripetizione spaziata) e il "Ripasso di oggi" dell'[Opening Gym](../chessgame/openings.html) | 10 min |
+| Partite rapid 10 minuti, con la lista di controllo a ogni mossa | quelle che vuoi |
+| Dopo ogni sconfitta: trova la mossa in cui hai perso materiale e scrivi in una riga quale domanda della lista hai saltato | 5 min a partita |
+
+Per la tattica conta la precisione, non la velocità: per ora niente Puzzle Storm o Puzzle Rush.
+
+**Una volta a settimana**: una partita di Giuoco Piano da [Logical Chess Move by Move](../books/logical-chess-move-by-move.pdf), cioè la Partita 1 (pagina 11 del PDF), la Partita 2 (pagina 19) o la Partita 5 (pagina 35). Prova a indovinare ogni mossa prima di leggerla: servono a imparare i piani del mediogioco, che è dove perdi le partite con l'Italiana.
+
+**Più avanti, verso i 1400-1500**: *Mastering Positional Chess* di Daniel Naroditsky, oppure *Il mio sistema* di Nimzowitsch, per la profilassi e il gioco posizionale.
 
 ## Per time control
 
-- **Rapid**: causa dominante il blunder in mediogioco (69.4% resa, 24.5% scacco matto — quest'ultimo non trascurabile: c'è anche cecità su minacce dirette, non solo perdita di materiale silenziosa). 11 partite perse in meno di 15 mosse, di cui 3 di Italian Game (6, 13, 14 mosse): vale la pena rivederle, potrebbe essere una trappola ricorrente nella stessa linea.
-- **Blitz**: causa dominante il tempo (42.4% timeout). È l'unico time control dove il problema non è "cosa sai" ma "quanto veloce lo applichi". 6 partite perse in meno di 15 mosse, 3 delle quali Italian Game (7, 7, 11 mosse) — stesso segnale del rapid, controlla se è la stessa linea a tradirti in entrambi i time control.
-- **Daily**: quasi tutto per resa (85.7%), zero per tempo scaduto (prevedibile, hai giorni per mossa). Con tutto quel tempo a disposizione i blunder indicano probabilmente disattenzione tra una mossa e l'altra più che mancanza di calcolo. Il trend di rating (1198→1166) copre oltre 3 anni (2023-02→2026-09): il segnale è debole, non trattarlo come indicazione affidabile del livello attuale.
+- **Rapid 10 minuti (principale)**: valgono le priorità 1-3. Il rating sale (+62 in 5 settimane), ma le cause delle sconfitte non sono cambiate rispetto a settembre (abbandono 69%, matto in aumento).
+- **Blitz 3 minuti: in pausa.** Il rating è sceso da 757 a 651 (−106) e il 46% delle sconfitte è per tempo scaduto. Il blitz allena l'abitudine di muovere senza controllare, cioè il contrario della priorità 1. Riprendilo quando la lista di controllo sarà diventata automatica in rapid.
+- **Daily**: l'87% delle sconfitte è per abbandono. Con giorni a disposizione per ogni mossa, è il posto ideale per applicare la lista di controllo con calma, anche su una scacchiera vera. Il dato sul rating (1163 → 1137) copre 3 anni e mezzo e non è affidabile.
 
 ## Repertorio aperture
 
-- **Mantenere**: Italian Game da Bianco — solido su tutti e tre i time control (62.5% rapid, 52.2% blitz, 46.5% daily, su campioni ampi: 23-43 partite).
-- **Ripassare con priorità**: [Spanish Game](study.md) col Nero (40% rapid, 40% blitz, 25% daily — debole ovunque, non solo in un time control) e [London System](study.md) col Nero (20% blitz su 5 partite, campione piccolo da confermare) — gli studi esistono già, vanno solo ripresi.
-- **Verificare**: Caro-Kann da Bianco resta forte e coerente (62.5% daily, 70% blitz) — nessuna azione richiesta, contrariamente alla revisione precedente dove il dato in blitz sembrava debole: con più partite si è chiarito che non è un problema.
-- **Da creare**: repertorio col Nero contro l'Italian Game (vedi priorità 4) e contro il Queen's Gambit (16.7% su 6 in daily) e Four Knights Game (20% su 5 in daily) — questi ultimi due su campioni ancora piccoli, da confermare alla prossima revisione prima di investirci uno studio dedicato.
+Tutte le linee sono nell'[Opening Gym](../chessgame/openings.html): *Impara* per conoscerle, *Allena* per ripassarle con la ripetizione spaziata.
+
+- **Col Bianco, 1.e4 e5 → Italiana: tenere.** Punteggio 53% su 100 partite. Nella palestra c'è solo quello che giochi davvero:
+  - 3...Bc5 4.c3 Nf6 5.d3
+  - 3...Nf6 4.d3
+  - 3...h6 4.d4
+
+  Il lavoro da fare è sui piani del mediogioco (Re1, Bb3, Nbd2-f1-g3, h3, d4 al momento giusto), non su nuove linee. Contro ...Na5 (15 partite, 5 vinte, 7 perse, 3 patte), gioca Bb3 in anticipo e poi Bc2.
+- **Col Bianco, 1.e4 c5 → Alapin 2.c3: nuova**, vedi la priorità 3.
+- **Col Nero contro l'Italiana → 3...Bc5: tenere.** In rapid il punteggio è salito dal 29% al 56,5%. Nella palestra ci sono le linee contro 4.d3 Nf6 5.Ng5 (rispondi 5...O-O) e contro 5.Nc3.
+- **Col Nero contro 3.Bb5, 3.Nc3, 3.c3 → da rinforzare**, vedi la priorità 4.
+- **Col Nero contro il London → tenere.** Non è un problema (4 vinte su 5 in daily). Le due linee del tuo studio sono nella palestra.
+- **Il resto va già bene**: Caro-Kann col Bianco 60%, Scandinava col Bianco 9 vinte su 10 in rapid.
 
 ## Prossima revisione
 
-Non a data fissa: rilancia `chess-fetch` + `chess-weakness-report` dopo altre ~50-100 partite giocate per time control, poi aggiorna questo piano con `chess-study-plan`. Punti specifici da ricontrollare la prossima volta: (1) se il calo di rating in rapid e blitz si è fermato dopo aver lavorato su tattica/tempo, (2) se le partite corte perse con l'Italian Game in rapid e blitz sono davvero la stessa trappola ricorrente, (3) se Queen's Gambit e Four Knights col Nero in daily restano deboli con più campione. Per il trend di rating in daily, alla prossima revisione filtra solo l'ultimo anno invece di tutta la cronologia dal 2023.
+Dopo altre ~50-100 partite rapid, cioè circa 2-3 settimane al ritmo attuale. Lancia `chess-fetch`, poi `chess-weakness-report`, poi aggiorna questo piano. Da controllare:
+
+1. La percentuale di sconfitte per abbandono (oggi 69%) e per scacco matto (oggi 27,5%) scende? È la misura diretta della lista di controllo.
+2. Gli abbandoni con al massimo un pezzo in meno (oggi 27 su 64) calano?
+3. Il punteggio contro la Siciliana col Bianco (oggi 3-9-2) migliora con l'Alapin?
+4. Il rating rapid continua a salire (oggi 1104)?
